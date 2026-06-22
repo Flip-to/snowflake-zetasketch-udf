@@ -42,4 +42,4 @@ jobs:
           name: shaded-jar-${{ github.sha }}
           path: target/snowflake-zetasketch-udf-*-jar-with-dependencies.jar
           if-no-files-found: error
-          retention-days: 14
+          retention-days: 5
